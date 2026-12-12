@@ -41,7 +41,6 @@ class UserController extends Controller
             session()->put('cart', $cart);
             return redirect()->back()->with('success', 'Produk masuk ke keranjang!');
         }
-
     
     public function lihatKeranjang(){ 
         $cart = session()->get('cart', []);

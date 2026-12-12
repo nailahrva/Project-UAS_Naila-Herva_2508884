@@ -28,7 +28,7 @@ Route::middleware('admin')->group(function () {
     Route::put('/update_produk/{id}', [AdminController::class, 'updateProduk'])->name('admin.updateproduk');
     Route::get('/kelola_pesanan', [AdminController::class, 'kelolaPesanan'])->name('admin.kelolapesanan');
     Route::post('/updatestatus/{id}', [AdminController::class, 'updateStatus'])->name('admin.updatestatus');
-    
+
 });
 
 Route::get('/', function () {
