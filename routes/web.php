@@ -18,8 +18,6 @@ Route::middleware('auth')->group(function () {
 });
 
 Route::middleware('admin')->group(function () {
-    Route::get('/add_category', [AdminController::class, 'addCategory'])->name('admin.addcategory');
-    Route::post('/add_category', [AdminController::class, 'postAddCategory'])->name('admin.postaddcategory');
     Route::get('/kelola_produk', [AdminController::class, 'kelolaProduk'])->name('admin.kelolaproduk');
     Route::get('/tambah_produk', [AdminController::class, 'tambahProduk'])->name('admin.tambahproduk');
     Route::post('/simpan_produk', [AdminController::class, 'postSimpanProduk'])->name('admin.simpanproduk');

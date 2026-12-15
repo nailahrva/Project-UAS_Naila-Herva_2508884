@@ -106,7 +106,6 @@
         <section class="no-padding-top no-padding-bottom">
           @yield('dashboard')
           @yield('kelola_produk')
-          @yield('add_category')
           @yield('kelola_pesanan')
         
         </section>
@@ -117,7 +116,7 @@
           <div class="footer__block block no-margin-bottom">
             <div class="container-fluid text-center">
               <!-- Please do not remove the backlink to us unless you support us at https://bootstrapious.com/donate. It is part of the license conditions. Thank you for understanding :)-->
-               <p class="no-margin-bottom">2018 &copy; Your company. Download From <a target="_blank" href="https://templateshub.net">Templates Hub</a>.</p>
+               <p class="no-margin-bottom">2026 &copy; Maisone Shop. All rights reserved </p>
             </div>
           </div>
         </footer>
